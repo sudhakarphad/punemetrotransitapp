@@ -1,0 +1,1 @@
+[Binary file upload requested by user; the attached image is stored in the conversation and not directly available to GitHub tools.]
